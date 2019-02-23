@@ -1,1 +1,1 @@
-Welcome to the agk-adlib-plugin wiki!
+List of [[General Commands]].
