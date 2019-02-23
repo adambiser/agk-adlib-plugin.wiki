@@ -144,7 +144,7 @@ Returns the number of subsongs in a song.
 ## GetMusicSystemVolume
 > GetMusicSystemVolume() as integer
 
-Returns the volume of the OPL2 synth.
+Returns the volume of the emulator.
 
 **Returns:** An integer from 0 to 100.
 
@@ -287,7 +287,7 @@ If changing the subsong for the currently playing song, the subsong will immedia
 > SetMusicSystemVolume(volume as integer)
 > * _volume_ - A number between 0 and 100 inclusive.  
 
-Sets the colume for the OPL2 synth.
+Sets the volume of the emulator.
 
 ## SetMusicVolume
 > SetMusicVolume(songID as integer, volume as integer)
