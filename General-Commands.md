@@ -36,7 +36,7 @@ Deletes all music managed by the plugin.
 
 ## DeleteExternalData
 > DeleteExternalData(entryname as string)
-> * _entryname_ - The   
+> * _entryname_ - The name of the entry to remove.  
 
 Deletes an external data entry.
 
@@ -174,7 +174,7 @@ Returns the volume of the given song ID.
 
 ## LoadExternalDataFromFile
 > LoadExternalDataFromFile(filename as string)
-> * _filename_ - The   
+> * _filename_ - The file to load.  This is used as the entry name internally.  
 
 Load external data required for some music file formats from a file.
 Will raise an error if an entry with this name already exists.
@@ -183,8 +183,8 @@ ie: The standard.bnk for ROL files.
 
 ## LoadExternalDataFromFileEx
 > LoadExternalDataFromFileEx(filename as string, entryname as string)
-> * _filename_ - 	The   
-> * _entryname_ - The   
+> * _filename_ - 	The file to load.  
+> * _entryname_ - The name of the entry.  Each music file format has its own naming convention.  
 
 Loads external data required for some music file formats from a file.
 Will raise an error if an entry with this name already exists.
@@ -195,8 +195,8 @@ This is the same as LoadExternalDataFromFile, but allows the internal entry name
 
 ## LoadExternalDataFromMemblock
 > LoadExternalDataFromMemblock(memblockID as integer, entryname as string)
-> * _memblockID_ - The   
-> * _entryname_ - The   
+> * _memblockID_ - The memblock to load.  
+> * _entryname_ - The name of the entry.  Each music file format has its own naming convention.  
 
 Loads external data required for some music file formats from a memblock.
 Will raise an error if an entry with this name already exists.
@@ -217,7 +217,7 @@ Loads song information from the given file name.
 ## LoadMusicFromMemblock
 > LoadMusicFromMemblock(memblockID as integer, filetype as string) as integer
 > * _memblockID_ - The memblock containing song information.  
-> * _filetype_ - The   
+> * _filetype_ - The file extension without the leading period indicating the type of data in the memblock.  
 
 Loads song information from the given memblock.
 
@@ -231,15 +231,15 @@ GetMusicPlaying will continue to return 1.
 
 ## PlayMusic
 > PlayMusic(songID as integer, loop as integer)
-> * _songID_ - The   
-> * _loop_ - 	The   
+> * _songID_ - The song ID to play.  
+> * _loop_ - 	The number of times to loop, or 1 to loop forever.  
 
 Play the song ID.
 
 ## PlaySound
 > PlaySound(songID as integer, subsong as integer)
-> * _songID_ - The   
-> * _subsong_ - The   
+> * _songID_ - The song ID containing the subsong.  
+> * _subsong_ - The subsong to play.  
 
 Plays a subsong as a sound effect.
 Some file formats, such as ADL files, contain many subsongs, some that are music and some that are sound effects.
@@ -255,9 +255,9 @@ Resumes music playback if it was paused.
 
 ## SeekMusic
 > SeekMusic(songID as integer, seconds as float, mode as integer)
-> * _songID_ - The   
-> * _seconds_ - The   
-> * _mode_ - 	0   
+> * _songID_ - The song ID.  
+> * _seconds_ - The time in seconds to seek to.  
+> * _mode_ - 	0 for absolute seeking, 1 for relative seeking.  
 
 Seeks to a given time value within the song.
 If the song is currently playing, it will continue playing from the new position.
@@ -268,7 +268,7 @@ Changing subsongs resets the seek position to the beginning.
 
 ## SetMusicLoopCount
 > SetMusicLoopCount(loop as integer)
-> * _loop_ - 	The   
+> * _loop_ - 	The number of times to loop, or 1 to loop forever.  
 
 Changes the number of times the current song will loop.
 This resets the loop count to 0.
