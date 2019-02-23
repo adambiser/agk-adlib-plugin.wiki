@@ -1,10 +1,10 @@
 ## Init
 > Init(emulator as integer) as integer
-> * _emulator_ - The emulator to use.
-1 = Nuked OPL3 emulator
-2 = DOSBox emulator.
-3 = Ken Silverman's emulator.
-4 = Tatsuyuki Satoh's emulator.
+> * _emulator_ - The emulator to use.  
+1 = Nuked OPL3 emulator  
+2 = DOSBox emulator.  
+3 = Ken Silverman's emulator.  
+4 = Tatsuyuki Satoh's emulator.  
 5 = Dual OPL.  
 
 Initializes the OPL2 soft synth.  This method should be called before attempting to do anything else with this plugin.
